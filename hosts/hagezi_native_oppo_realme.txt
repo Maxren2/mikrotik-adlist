@@ -1,7 +1,8 @@
 ! Original: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.oppo-realme.txt
-! Version: 2026.1114.1838.14
-! Last modified: 2026-11-15T13:02:09.295Z
+! Version: 2026.1120.2238.40
+! Last modified: 2026-11-22T13:41:46.950Z
 ! Transformed by: https://github.com/Maxren2/mikrotik-adlist
+0.0.0.0 opex-service-eu-allawna-e3dde.fr-w01.cngw.allawnos.com
 0.0.0.0 classify-app-eu.allawnos.com
 0.0.0.0 classify-app-in.allawnos.com
 0.0.0.0 classify-app-sg.allawnos.com
@@ -336,6 +337,7 @@
 0.0.0.0 adxu-bigo-sg.heytapmobile.com
 0.0.0.0 bdapi-ads-in.heytapmobile.com
 0.0.0.0 bdapi-ads-sg.heytapmobile.com
+0.0.0.0 browser-api-au.heytapmobile.com
 0.0.0.0 browser-api-br.heytapmobile.com
 0.0.0.0 browser-api-fr.heytapmobile.com
 0.0.0.0 browser-api-gl.heytapmobile.com

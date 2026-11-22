@@ -1,6 +1,6 @@
 ! Original: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/dyndns.txt
-! Version: 2026.1115.0856.35
-! Last modified: 2026-11-15T13:02:07.923Z
+! Version: 2026.1122.0906.35
+! Last modified: 2026-11-22T13:41:45.150Z
 ! Transformed by: https://github.com/Maxren2/mikrotik-adlist
 0.0.0.0 dyn.addr.tools
 0.0.0.0 changeip.co.uk
@@ -164,7 +164,6 @@
 0.0.0.0 cbopelousas.com
 0.0.0.0 cbu.net
 0.0.0.0 cechire.com
-0.0.0.0 celebsplay.com
 0.0.0.0 celltrak.mobi
 0.0.0.0 centserver.com
 0.0.0.0 cf.gs
@@ -258,6 +257,7 @@
 0.0.0.0 ddnsgeek.com
 0.0.0.0 ddnsguru.com
 0.0.0.0 ddnsking.com
+0.0.0.0 ddnslive.com
 0.0.0.0 ddnss.ch
 0.0.0.0 ddnss.de
 0.0.0.0 ddnss.eu
@@ -1003,7 +1003,6 @@
 0.0.0.0 myip.org
 0.0.0.0 myiphost.com
 0.0.0.0 myjino.ru
-0.0.0.0 mylftv.com
 0.0.0.0 mylogisoft.com
 0.0.0.0 mymediapc.net
 0.0.0.0 mymom.info

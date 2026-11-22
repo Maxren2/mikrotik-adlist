@@ -1,6 +1,6 @@
 ! Original: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.xiaomi.txt
-! Version: 2026.1113.1930.20
-! Last modified: 2026-11-15T13:02:10.367Z
+! Version: 2026.1120.2239.17
+! Last modified: 2026-11-22T13:41:48.321Z
 ! Transformed by: https://github.com/Maxren2/mikrotik-adlist
 0.0.0.0 traffic-media.co.uk
 0.0.0.0 mistat.india.xiaomi.com.edgesuite.net
@@ -31,6 +31,7 @@
 0.0.0.0 mistat.intl.xiaomi.com.ksyna.net
 0.0.0.0 mistat.rus.xiaomi.com.ksyna.net
 0.0.0.0 ad.intl.xiaomi.com.mgslb.com
+0.0.0.0 mistat.xiaomi.com.mgslb.com
 0.0.0.0 video.kts.g.mi.com
 0.0.0.0 d.g.mi.com
 0.0.0.0 migc.g.mi.com

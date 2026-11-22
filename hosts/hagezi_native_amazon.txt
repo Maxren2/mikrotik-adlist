@@ -1,6 +1,6 @@
 ! Original: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.amazon.txt
-! Version: 2026.1113.1925.43
-! Last modified: 2026-11-15T13:02:08.770Z
+! Version: 2026.1120.2234.15
+! Last modified: 2026-11-22T13:41:46.199Z
 ! Transformed by: https://github.com/Maxren2/mikrotik-adlist
 0.0.0.0 3px.axp.amazon-adsystem.com
 0.0.0.0 aan.amazon.co.jp
@@ -167,7 +167,6 @@
 0.0.0.0 fls-cn.amazon-adsystem.com
 0.0.0.0 fls-cn.amazon.cn
 0.0.0.0 fls-cn.amazon.com
-0.0.0.0 fls-eu.amazon-adsystem.com
 0.0.0.0 fls-eu.amazon.ae
 0.0.0.0 fls-eu.amazon.co.uk
 0.0.0.0 fls-eu.amazon.com.be
@@ -184,12 +183,10 @@
 0.0.0.0 fls-eu.amazon.sa
 0.0.0.0 fls-eu.amazon.se
 0.0.0.0 fls-fe-opf.amazon.com
-0.0.0.0 fls-fe.amazon-adsystem.com
 0.0.0.0 fls-fe.amazon.co.jp
 0.0.0.0 fls-fe.amazon.com.au
 0.0.0.0 fls-fe.amazon.com
 0.0.0.0 fls-fe.amazon.sg
-0.0.0.0 fls-na.amazon-adsystem.com
 0.0.0.0 fls-na.amazon.ca
 0.0.0.0 fls-na.amazon.com.br
 0.0.0.0 fls-na.amazon.com.mx
@@ -283,6 +280,7 @@
 0.0.0.0 sponsored-ads-eu.amazon.pl
 0.0.0.0 sponsored-ads-eu.amazon.sa
 0.0.0.0 sponsored-ads-eu.amazon.se
+0.0.0.0 sponsored-ads-euc-1.amazon-adsystem.com
 0.0.0.0 sponsored-ads-fe.amazon-adsystem.com
 0.0.0.0 sponsored-ads-na.amazon-adsystem.com
 0.0.0.0 sponsored-ads.amazon.ae

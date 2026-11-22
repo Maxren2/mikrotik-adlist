@@ -1,6 +1,6 @@
 ! Original: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/doh.txt
-! Version: 2026.1115.0856.44
-! Last modified: 2026-11-15T13:02:07.227Z
+! Version: 2026.1121.2359.22
+! Last modified: 2026-11-22T13:41:44.480Z
 ! Transformed by: https://github.com/Maxren2/mikrotik-adlist
 0.0.0.0 ss.0001.xyz
 0.0.0.0 ns.00dani.me
@@ -163,6 +163,9 @@
 0.0.0.0 dns.adguard.com
 0.0.0.0 dns-family.adguard.com
 0.0.0.0 dns-unfiltered.adguard.com
+0.0.0.0 dns.adguarddns.com
+0.0.0.0 family.adguarddns.com
+0.0.0.0 unfiltered.adguarddns.com
 0.0.0.0 dns.adnull.com
 0.0.0.0 dns.adrianlam.com
 0.0.0.0 adguard.adrianofrongillo.ovh
@@ -241,7 +244,6 @@
 0.0.0.0 ag.apollohct.com
 0.0.0.0 ds.appl.pk
 0.0.0.0 doh.dns.apple.com
-0.0.0.0 mask-api.fe.apple-dns.net
 0.0.0.0 dns.applewebkit.dev
 0.0.0.0 doh.appliedprivacy.net
 0.0.0.0 dot1.appliedprivacy.net
@@ -1103,7 +1105,6 @@
 0.0.0.0 rafi.dynns.com
 0.0.0.0 adguard.ekhozie.dynu.net
 0.0.0.0 ccadguard.dynu.net
-0.0.0.0 flyloadguard.dynu.net
 0.0.0.0 quangdo92.dynu.net
 0.0.0.0 gustamadh.dynv6.net
 0.0.0.0 dns.dynx.pro
@@ -1644,6 +1645,7 @@
 0.0.0.0 host.jerry-lee.uk
 0.0.0.0 dns.jerrylee.uk
 0.0.0.0 dns.jerryw.cn
+0.0.0.0 adguard.jfchenier.ca
 0.0.0.0 dns.jhangy.us
 0.0.0.0 dns.jichi.io
 0.0.0.0 dns.jimirobaer.be
@@ -2305,6 +2307,7 @@
 0.0.0.0 adguard.pggns.de
 0.0.0.0 dns.pgnhatrang.com
 0.0.0.0 dns.phillipjberry.net
+0.0.0.0 doh.centraleu.pi-dns.com
 0.0.0.0 adguard.piekacz.pl
 0.0.0.0 dns.pierzchlewicz.pl
 0.0.0.0 dns.pieterdherde.com
@@ -2408,6 +2411,7 @@
 0.0.0.0 dns12.quad9.net
 0.0.0.0 dns13.quad9.net
 0.0.0.0 dns9.quad9.net
+0.0.0.0 doh-mullvad.quad9.net
 0.0.0.0 dns.quanhd.net
 0.0.0.0 dns.quickline.ch
 0.0.0.0 doh.quickline.ch
@@ -2899,7 +2903,6 @@
 0.0.0.0 dns.w3ctag.org
 0.0.0.0 bh.wael.name
 0.0.0.0 dns.wael.name
-0.0.0.0 dns.wahr.top
 0.0.0.0 aqua.is.my.waifu.cz
 0.0.0.0 darkness.is.my.waifu.cz
 0.0.0.0 megumin.is.my.waifu.cz
@@ -3142,7 +3145,6 @@
 0.0.0.0 beacon.dog
 0.0.0.0 beatquantum.com
 0.0.0.0 berd.moe
-0.0.0.0 bestwon203.com
 0.0.0.0 blockdns.com
 0.0.0.0 bluedns.xyz
 0.0.0.0 bluemood.me
@@ -3199,6 +3201,7 @@
 0.0.0.0 dns.sb
 0.0.0.0 dns.watch
 0.0.0.0 dns-free.link
+0.0.0.0 dns0.eu
 0.0.0.0 dns4me.net
 0.0.0.0 dns8.org
 0.0.0.0 dnsdoh.art
@@ -3233,7 +3236,6 @@
 0.0.0.0 dvgarm.com
 0.0.0.0 easyhandshake.com
 0.0.0.0 echooff.xyz
-0.0.0.0 edgy-dns.com
 0.0.0.0 egorovna.su
 0.0.0.0 ejaysss.dev
 0.0.0.0 eliatofani.ovh
@@ -3263,7 +3265,6 @@
 0.0.0.0 globalcloud.ir
 0.0.0.0 goldview.in
 0.0.0.0 golegana.de
-0.0.0.0 graveofhope.ru
 0.0.0.0 greatideasforlife.lol
 0.0.0.0 greppie.nl
 0.0.0.0 grunwald-marc.de
@@ -3351,6 +3352,9 @@
 0.0.0.0 lukscasino-929-tr.xyz
 0.0.0.0 lunar-dns.de
 0.0.0.0 mabuktogel.business
+0.0.0.0 mabuktogel.cards
+0.0.0.0 mabuktogel.enterprises
+0.0.0.0 mabuktogel.ltd
 0.0.0.0 mabuktogel.marketing
 0.0.0.0 mabuktogel.properties
 0.0.0.0 mabuktogel.solutions
@@ -3424,6 +3428,7 @@
 0.0.0.0 pm7051-br.xyz
 0.0.0.0 polisitogel.beauty
 0.0.0.0 polisitogel.contractors
+0.0.0.0 polisitogel.green
 0.0.0.0 polisitogel.hair
 0.0.0.0 polisitogel.webcam
 0.0.0.0 privatebard.com
@@ -3489,7 +3494,6 @@
 0.0.0.0 surt.ovh
 0.0.0.0 svg33.eu
 0.0.0.0 szyrzyk.pl
-0.0.0.0 tecdrive.site
 0.0.0.0 tecworx.at
 0.0.0.0 teknorota.com
 0.0.0.0 telex.app

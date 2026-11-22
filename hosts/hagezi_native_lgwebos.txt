@@ -1,6 +1,6 @@
 ! Original: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.lgwebos.txt
-! Version: 2026.1113.2229.53
-! Last modified: 2026-11-15T13:02:09.159Z
+! Version: 2026.1120.2237.05
+! Last modified: 2026-11-22T13:41:46.759Z
 ! Transformed by: https://github.com/Maxren2/mikrotik-adlist
 0.0.0.0 lgads.adsmeasurement.com
 0.0.0.0 ae-ad-lgsmartad-com.aws-prd.net
@@ -146,6 +146,7 @@
 0.0.0.0 et-info-lgsmartad-com.aws-prd.net
 0.0.0.0 et-rdx2-lgtvsdp-com.aws-prd.net
 0.0.0.0 eu7-info-lgsmartad-com.aws-prd.net
+0.0.0.0 eu7-rdx2-lgtvsdp-com.aws-prd.net
 0.0.0.0 fi-ad-lgsmartad-com.aws-prd.net
 0.0.0.0 fi-info-lgsmartad-com.aws-prd.net
 0.0.0.0 fi-rdx2-lgtvsdp-com.aws-prd.net
