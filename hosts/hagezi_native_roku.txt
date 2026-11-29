@@ -1,6 +1,6 @@
 ! Original: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.roku.txt
-! Version: 2026.1113.1928.19
-! Last modified: 2026-11-15T13:02:09.479Z
+! Version: 2026.1127.2231.00
+! Last modified: 2026-11-29T14:39:44.241Z
 ! Transformed by: https://github.com/Maxren2/mikrotik-adlist
 0.0.0.0 roku.adsmeasurement.com
 0.0.0.0 adeng-identity-prod3.bdp.roku.com
@@ -24,9 +24,6 @@
 0.0.0.0 ads-us-west-2.delivery.roku.com
 0.0.0.0 ads.gcp.roku.com
 0.0.0.0 logs.prod.ap.int.roku.com
-0.0.0.0 ad.usw2.qa.ap.int.roku.com
-0.0.0.0 ad.qa.ap.int.roku.com
-0.0.0.0 logs.qa.ap.int.roku.com
 0.0.0.0 ad-eng.prod.rpay.int.roku.com
 0.0.0.0 ad-eng.staging.rpay.int.roku.com
 0.0.0.0 advertising.qa.us-east-1.dev.msc.roku.com

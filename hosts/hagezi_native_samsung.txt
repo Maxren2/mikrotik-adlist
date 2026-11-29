@@ -1,6 +1,6 @@
 ! Original: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.samsung.txt
-! Version: 2026.1113.2231.22
-! Last modified: 2026-11-15T13:02:09.609Z
+! Version: 2026.1127.2233.03
+! Last modified: 2026-11-29T14:39:44.435Z
 ! Transformed by: https://github.com/Maxren2/mikrotik-adlist
 0.0.0.0 samsung-com.112.2o7.net
 0.0.0.0 metric.account-samsung.com
@@ -197,7 +197,6 @@
 0.0.0.0 moai-dev-samsung.com
 0.0.0.0 qmds-dev-samsung.com
 0.0.0.0 samsungacr.com
-0.0.0.0 samsungadhub.com
 0.0.0.0 samsungads.com
 0.0.0.0 samsungallstore.com
 0.0.0.0 samsungr.com

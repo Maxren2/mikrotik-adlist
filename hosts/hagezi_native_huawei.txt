@@ -1,6 +1,6 @@
 ! Original: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.huawei.txt
-! Version: 2026.1113.1927.19
-! Last modified: 2026-11-15T13:02:09.295Z
+! Version: 2026.1127.2228.26
+! Last modified: 2026-11-29T14:39:43.657Z
 ! Transformed by: https://github.com/Maxren2/mikrotik-adlist
 0.0.0.0 browsercfg-drcn.cloud.dbankcloud.cn
 0.0.0.0 ubacollect-drcn.cloud.dbankcloud.cn
@@ -146,7 +146,6 @@
 0.0.0.0 nsp-logservice-weardevice-p42-drcn.obs.cn-north-2.myhuaweicloud.com
 0.0.0.0 nsp-logservice-weardevice-p51-drcn.obs.cn-north-2.myhuaweicloud.com
 0.0.0.0 nsp-logservice-hiview-p01-drru.obs.ru-northwest-2.myhuaweicloud.ru
-0.0.0.0 logserver.nzxcloud.cn
 0.0.0.0 hihonor.api.useinsider.com
 0.0.0.0 logservice.vmall.com
 0.0.0.0 h4g3z1-native-huawei.web.app

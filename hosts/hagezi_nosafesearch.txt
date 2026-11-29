@@ -1,6 +1,6 @@
 ! Original: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/nosafesearch.txt
-! Version: 2026.1120.2219.40
-! Last modified: 2026-11-22T13:41:45.809Z
+! Version: 2026.1127.2213.42
+! Last modified: 2026-11-29T14:39:42.939Z
 ! Transformed by: https://github.com/Maxren2/mikrotik-adlist
 0.0.0.0 search.0xgingi.com
 0.0.0.0 search.2b9t.xyz
@@ -98,7 +98,6 @@
 0.0.0.0 searchalot.com
 0.0.0.0 searche.org
 0.0.0.0 searx.party
-0.0.0.0 searx.ru
 0.0.0.0 searx.si
 0.0.0.0 searx.space
 0.0.0.0 searx.work

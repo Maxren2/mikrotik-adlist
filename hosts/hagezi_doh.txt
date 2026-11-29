@@ -1,6 +1,6 @@
 ! Original: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/doh.txt
-! Version: 2026.1121.2359.22
-! Last modified: 2026-11-22T13:41:44.480Z
+! Version: 2026.1128.1551.28
+! Last modified: 2026-11-29T14:39:41.610Z
 ! Transformed by: https://github.com/Maxren2/mikrotik-adlist
 0.0.0.0 ss.0001.xyz
 0.0.0.0 ns.00dani.me
@@ -405,7 +405,6 @@
 0.0.0.0 agh.broaddy.com
 0.0.0.0 service.broe.ru
 0.0.0.0 dns.brono.cloud
-0.0.0.0 home.bruckmoser.it
 0.0.0.0 81.brudnowski.eu
 0.0.0.0 81xyz.brudnowski.eu
 0.0.0.0 doh.bt.com
@@ -550,7 +549,6 @@
 0.0.0.0 doh.tsmu.co.id
 0.0.0.0 dns1.understandingcyber.co.uk
 0.0.0.0 dns.unknown-universe.co.uk
-0.0.0.0 doh.vpsdns.co.za
 0.0.0.0 dns.walshnet.co.uk
 0.0.0.0 agh.workfordemo.co.in
 0.0.0.0 cipherdns.co.za
@@ -1121,6 +1119,7 @@
 0.0.0.0 dns.edc-pws.com
 0.0.0.0 dns.eddi.net
 0.0.0.0 doh.eddi.net
+0.0.0.0 dns.edgeburnmedia.com
 0.0.0.0 dns.edgeworkssystems.ca
 0.0.0.0 doh.edifiels.ru
 0.0.0.0 dns.edison42.dev
@@ -1201,7 +1200,6 @@
 0.0.0.0 tartanbahn.eu.org
 0.0.0.0 v2rich.eu.org
 0.0.0.0 yanggan.eu.org
-0.0.0.0 vm596152.eurodir.ru
 0.0.0.0 exns1.exalto.nu
 0.0.0.0 dns.exhome.pl
 0.0.0.0 adguard.eximpius.xyz
@@ -1334,11 +1332,9 @@
 0.0.0.0 dns.garymarek.me
 0.0.0.0 adguard.gattow.com
 0.0.0.0 ad.gaukova.ru
-0.0.0.0 dns.gearworks.app
 0.0.0.0 adg.geili.me
 0.0.0.0 dns.geohide.ru
 0.0.0.0 alyus.geri.vip
-0.0.0.0 geshido.vpn.geshido.ru
 0.0.0.0 roma.vpn.geshido.ru
 0.0.0.0 ashixu.ggff.net
 0.0.0.0 adguard.ghkyzz.us
@@ -1416,7 +1412,6 @@
 0.0.0.0 dns.hahnjo.de
 0.0.0.0 dns.haka.se
 0.0.0.0 dns.hakim.one
-0.0.0.0 dns.hakutakucn.com
 0.0.0.0 dns.hanahira.dev
 0.0.0.0 adguard.haneulo.com
 0.0.0.0 dns.hanmey.de
@@ -1666,7 +1661,6 @@
 0.0.0.0 adguard.jodatacenter.com
 0.0.0.0 dns.joey01245.nl
 0.0.0.0 dmjp.joeyl.de
-0.0.0.0 adguard.johanliebert.top
 0.0.0.0 dns.johndave.me
 0.0.0.0 child.joindns4.eu
 0.0.0.0 child-noads.joindns4.eu
@@ -1888,7 +1882,6 @@
 0.0.0.0 dns.mateo.ovh
 0.0.0.0 dns.mathewakhil.online
 0.0.0.0 rasp.matthias-iwer.de
-0.0.0.0 dns.matthias-prost.com
 0.0.0.0 dns.maybe.icu
 0.0.0.0 dns.mayr.ws
 0.0.0.0 dns.mbrjun.cn
@@ -1956,7 +1949,6 @@
 0.0.0.0 dns.moondip.net
 0.0.0.0 dns.moonssif.com
 0.0.0.0 dns.moonwx.net
-0.0.0.0 disinformer.mooo.com
 0.0.0.0 e23a.mooo.com
 0.0.0.0 feellike.mooo.com
 0.0.0.0 helsh0ru5.mooo.com
@@ -2308,6 +2300,19 @@
 0.0.0.0 dns.pgnhatrang.com
 0.0.0.0 dns.phillipjberry.net
 0.0.0.0 doh.centraleu.pi-dns.com
+0.0.0.0 dot.centraleu.pi-dns.com
+0.0.0.0 doh.eastas.pi-dns.com
+0.0.0.0 dot.eastas.pi-dns.com
+0.0.0.0 doh.eastau.pi-dns.com
+0.0.0.0 dot.eastau.pi-dns.com
+0.0.0.0 doh.eastus.pi-dns.com
+0.0.0.0 dot.eastus.pi-dns.com
+0.0.0.0 doh.northeu.pi-dns.com
+0.0.0.0 dot.northeu.pi-dns.com
+0.0.0.0 doh.westeu.pi-dns.com
+0.0.0.0 doh.westus.pi-dns.com
+0.0.0.0 dot.westus.pi-dns.com
+0.0.0.0 doh.pi-dns.com
 0.0.0.0 adguard.piekacz.pl
 0.0.0.0 dns.pierzchlewicz.pl
 0.0.0.0 dns.pieterdherde.com
@@ -2392,6 +2397,7 @@
 0.0.0.0 oracle.q66z.com
 0.0.0.0 home.qbak.net
 0.0.0.0 adk.qcloud.work
+0.0.0.0 v.qdev.cc
 0.0.0.0 dns.qkc.fr
 0.0.0.0 dns.qpt.one
 0.0.0.0 dns2.qpt.one
@@ -2457,7 +2463,6 @@
 0.0.0.0 dns.reolinks.ru
 0.0.0.0 dns.repinger.com
 0.0.0.0 dns.repressoh.it
-0.0.0.0 wg.req1.fr
 0.0.0.0 x.res.wang
 0.0.0.0 dns.resoft.org
 0.0.0.0 dnspub.restena.lu
@@ -2691,6 +2696,7 @@
 0.0.0.0 dns.sv-zauner.at
 0.0.0.0 dns.svoi.dev
 0.0.0.0 vps.swhome.by
+0.0.0.0 dns.swin.pro
 0.0.0.0 dns.switch.ch
 0.0.0.0 dns-cache.switch.ch
 0.0.0.0 dns-cache2.switch.ch
@@ -3043,7 +3049,6 @@
 0.0.0.0 dns.zarchbox.fr
 0.0.0.0 register.zedzander.com
 0.0.0.0 dns.zemows.industries
-0.0.0.0 doh.zephyrus.id
 0.0.0.0 adguard-kartoffel.zernico.de
 0.0.0.0 oraclejp01.zerotorez.com
 0.0.0.0 d.zhanchuraevv.ru
@@ -3081,7 +3086,6 @@
 0.0.0.0 20010114.xyz
 0.0.0.0 220913.xyz
 0.0.0.0 233py.com
-0.0.0.0 3dcosas.xyz
 0.0.0.0 3dns.eu
 0.0.0.0 3jjxxl.tech
 0.0.0.0 51576162.ru
@@ -3122,7 +3126,6 @@
 0.0.0.0 amazonka7.ru
 0.0.0.0 an81dns.ru
 0.0.0.0 andrewnw.xyz
-0.0.0.0 andrey93rus.ru
 0.0.0.0 angrysky.ru
 0.0.0.0 anixlab.com
 0.0.0.0 applied-privacy.net
@@ -3146,7 +3149,6 @@
 0.0.0.0 beatquantum.com
 0.0.0.0 berd.moe
 0.0.0.0 blockdns.com
-0.0.0.0 bluedns.xyz
 0.0.0.0 bluemood.me
 0.0.0.0 bobstrecansky.com
 0.0.0.0 borisov.page
@@ -3326,7 +3328,6 @@
 0.0.0.0 kilabit.info
 0.0.0.0 kjmserwis.pl
 0.0.0.0 knight1.de
-0.0.0.0 kocapb.ru
 0.0.0.0 kokesh.se
 0.0.0.0 kombaina.com
 0.0.0.0 komo4ek.ru
@@ -3351,9 +3352,14 @@
 0.0.0.0 lukscasino-542-tr.xyz
 0.0.0.0 lukscasino-929-tr.xyz
 0.0.0.0 lunar-dns.de
+0.0.0.0 mabuktogel.builders
 0.0.0.0 mabuktogel.business
 0.0.0.0 mabuktogel.cards
+0.0.0.0 mabuktogel.creditcard
+0.0.0.0 mabuktogel.degree
 0.0.0.0 mabuktogel.enterprises
+0.0.0.0 mabuktogel.immobilien
+0.0.0.0 mabuktogel.limited
 0.0.0.0 mabuktogel.ltd
 0.0.0.0 mabuktogel.marketing
 0.0.0.0 mabuktogel.properties
@@ -3430,6 +3436,7 @@
 0.0.0.0 polisitogel.contractors
 0.0.0.0 polisitogel.green
 0.0.0.0 polisitogel.hair
+0.0.0.0 polisitogel.living
 0.0.0.0 polisitogel.webcam
 0.0.0.0 privatebard.com
 0.0.0.0 project-evoex.de
@@ -3488,7 +3495,6 @@
 0.0.0.0 ssytnik.de
 0.0.0.0 sterlingharris.com
 0.0.0.0 strassmair.org
-0.0.0.0 structoriumwings.ru
 0.0.0.0 sunnygyl.com
 0.0.0.0 surfbelow.com
 0.0.0.0 surt.ovh
@@ -3514,7 +3520,6 @@
 0.0.0.0 trovs.ru
 0.0.0.0 truta.org
 0.0.0.0 tujenasnaszato.xyz
-0.0.0.0 tuskythehusky.tech
 0.0.0.0 twoncorgi.su
 0.0.0.0 typaza.com
 0.0.0.0 ublockdns.com
