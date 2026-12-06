@@ -1,6 +1,6 @@
 ! Original: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.samsung.txt
-! Version: 2026.1127.2233.03
-! Last modified: 2026-11-29T14:39:44.435Z
+! Version: 2026.1204.2224.04
+! Last modified: 2026-12-06T14:47:11.623Z
 ! Transformed by: https://github.com/Maxren2/mikrotik-adlist
 0.0.0.0 samsung-com.112.2o7.net
 0.0.0.0 metric.account-samsung.com
@@ -126,7 +126,6 @@
 0.0.0.0 prderrordumphsm.samsungcloudsolution.com
 0.0.0.0 prderrordumpssm.samsungcloudsolution.net
 0.0.0.0 report.gras.samsungdm.com
-0.0.0.0 us-report.gras.samsungdm.com
 0.0.0.0 diagmon-policy.samsungdm.com
 0.0.0.0 diagmon-serviceapi.samsungdm.com
 0.0.0.0 dev-apigw.samsungdmroute.com

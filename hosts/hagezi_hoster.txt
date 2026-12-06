@@ -1,6 +1,6 @@
 ! Original: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/hoster.txt
-! Version: 2026.1128.2315.24
-! Last modified: 2026-11-29T14:39:42.490Z
+! Version: 2026.1206.0257.44
+! Last modified: 2026-12-06T14:47:09.436Z
 ! Transformed by: https://github.com/Maxren2/mikrotik-adlist
 0.0.0.0 one4u.0lx.net
 0.0.0.0 ipfs.eth.aragon.network
@@ -76,6 +76,7 @@
 0.0.0.0 000webapp.com
 0.0.0.0 000webhost.com
 0.0.0.0 000webhost.info
+0.0.0.0 000webhostapp.com
 0.0.0.0 00author.com
 0.0.0.0 00freehost.com
 0.0.0.0 00freeweb.com
@@ -187,6 +188,7 @@
 0.0.0.0 9down.com
 0.0.0.0 9gb.de
 0.0.0.0 9k.com
+0.0.0.0 9vpsta1.com
 0.0.0.0 a.gp
 0.0.0.0 a-loch.de
 0.0.0.0 a0001.net
@@ -214,6 +216,7 @@
 0.0.0.0 ac-page.com
 0.0.0.0 ac6.de
 0.0.0.0 admarketlocation.com
+0.0.0.0 aeonjp.shop
 0.0.0.0 aeza.network
 0.0.0.0 ag.gp
 0.0.0.0 ag0rcgwjv5.com
@@ -483,6 +486,7 @@
 0.0.0.0 cyberfight.de
 0.0.0.0 cz.cc
 0.0.0.0 cz.gp
+0.0.0.0 czweb.org
 0.0.0.0 d.gp
 0.0.0.0 d3l.de
 0.0.0.0 da.cx
@@ -545,7 +549,6 @@
 0.0.0.0 efacturas.net
 0.0.0.0 eg.gp
 0.0.0.0 ehaitao.com
-0.0.0.0 electronicfiles.net
 0.0.0.0 elementfx.com
 0.0.0.0 emochila.com
 0.0.0.0 emyspot.com
@@ -663,7 +666,9 @@
 0.0.0.0 fun.pe
 0.0.0.0 fun5.de
 0.0.0.0 fw.bz
+0.0.0.0 fwb4me.us
 0.0.0.0 fwh.is
+0.0.0.0 gajukogyxywahu.com
 0.0.0.0 gakken.shop
 0.0.0.0 galeon.com
 0.0.0.0 game.lc
@@ -672,6 +677,7 @@
 0.0.0.0 gearhostpreview.com
 0.0.0.0 genblogger.com
 0.0.0.0 getenjoyment.net
+0.0.0.0 getfile.biz
 0.0.0.0 getresponsesite.com
 0.0.0.0 gg123.vip
 0.0.0.0 gilde.in
@@ -699,6 +705,7 @@
 0.0.0.0 han.gl
 0.0.0.0 hanefra7bikiemta.com
 0.0.0.0 hardbin.com
+0.0.0.0 harise.shop
 0.0.0.0 hase.in
 0.0.0.0 hashnode.dev
 0.0.0.0 healthyemployee.me
@@ -714,6 +721,7 @@
 0.0.0.0 hostfree.pw
 0.0.0.0 hostingersite.com
 0.0.0.0 hostingsiteforfree.com
+0.0.0.0 hostland.pro
 0.0.0.0 hot.lc
 0.0.0.0 hotfile.com
 0.0.0.0 hotshare.net
@@ -754,6 +762,7 @@
 0.0.0.0 inbox24.net
 0.0.0.0 inbox24.org
 0.0.0.0 infinityfree.me
+0.0.0.0 infinityfree.net
 0.0.0.0 infinityfreeapp.com
 0.0.0.0 info.cm
 0.0.0.0 info.nu
@@ -955,12 +964,12 @@
 0.0.0.0 netz.tl
 0.0.0.0 newmail.ru
 0.0.0.0 nexgenelectricct.com
-0.0.0.0 nexmicrosystems.com
 0.0.0.0 nftstorage.link
 0.0.0.0 ngrok-free.app
 0.0.0.0 ngrok-free.dev
 0.0.0.0 nicepage.io
 0.0.0.0 nichesite.org
+0.0.0.0 nikoha.shop
 0.0.0.0 nl.gp
 0.0.0.0 nl.kg
 0.0.0.0 noads.biz
@@ -1001,7 +1010,6 @@
 0.0.0.0 opisial.com
 0.0.0.0 orgfree.com
 0.0.0.0 orgsites.com
-0.0.0.0 os.md
 0.0.0.0 oundhertobeconsist.org
 0.0.0.0 over-blog.com
 0.0.0.0 own-free-website.com
@@ -1163,6 +1171,7 @@
 0.0.0.0 start.page
 0.0.0.0 staticrun.app
 0.0.0.0 storacha.link
+0.0.0.0 stormhoster.com
 0.0.0.0 stormloader.com
 0.0.0.0 stormpages.com
 0.0.0.0 studio.site
@@ -1176,6 +1185,7 @@
 0.0.0.0 sylu.cc
 0.0.0.0 sylu.net
 0.0.0.0 synergize.co
+0.0.0.0 systemsecurenow.icu
 0.0.0.0 t.gp
 0.0.0.0 t35.com
 0.0.0.0 talk4fun.net
@@ -1189,6 +1199,7 @@
 0.0.0.0 tempisite.com
 0.0.0.0 temporary.site
 0.0.0.0 temporary-demo.site
+0.0.0.0 temu-jp.shop
 0.0.0.0 tentbuildingservices.eu
 0.0.0.0 test.lc
 0.0.0.0 testingnow.me
@@ -1304,7 +1315,6 @@
 0.0.0.0 wapka.store
 0.0.0.0 wapka.top
 0.0.0.0 wapka.website
-0.0.0.0 wavesnetwork.dev
 0.0.0.0 web.gg
 0.0.0.0 web.pe
 0.0.0.0 web-chat.eu
