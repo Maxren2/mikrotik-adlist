@@ -1,6 +1,6 @@
 ! Original: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/doh.top.txt
-! Version: 2026.1206.0824.39
-! Last modified: 2026-12-06T14:47:08.813Z
+! Version: 2026.1213.0755.48
+! Last modified: 2026-12-13T20:29:52.546Z
 ! Transformed by: https://github.com/Maxren2/mikrotik-adlist
 0.0.0.0 httpdns.music.163.com
 0.0.0.0 doh.360.cn
@@ -146,6 +146,7 @@
 0.0.0.0 adblockersite.com
 0.0.0.0 adfreedns.top
 0.0.0.0 adguard-dns.com
+0.0.0.0 affsoft.cc
 0.0.0.0 ahadns.net
 0.0.0.0 alidns.com
 0.0.0.0 andrewnw.xyz
@@ -155,12 +156,15 @@
 0.0.0.0 bancuh.com
 0.0.0.0 bazooki-infra.dev
 0.0.0.0 beacon.dog
+0.0.0.0 beatquantum.com
 0.0.0.0 bluemood.me
 0.0.0.0 bravedns.com
 0.0.0.0 c-dns.com
+0.0.0.0 catchen121299.top
 0.0.0.0 catdns.org
 0.0.0.0 cfdjb.org
 0.0.0.0 cleanbrowsing.org
+0.0.0.0 cloudbenders.fun
 0.0.0.0 cloudflare-dns.com
 0.0.0.0 cloudflare-gateway.com
 0.0.0.0 cloudflareresolve.com
@@ -169,14 +173,15 @@
 0.0.0.0 crypto.sx
 0.0.0.0 cryptostorm.is
 0.0.0.0 cryptroute.com
-0.0.0.0 cubedns.com
 0.0.0.0 cynntex.fun
 0.0.0.0 deep-henchman-excuse.cfd
 0.0.0.0 dingdangnao.com
+0.0.0.0 dns.expert
 0.0.0.0 dns.google
 0.0.0.0 dns.pub
 0.0.0.0 dns.sb
 0.0.0.0 dns.watch
+0.0.0.0 dns-free.link
 0.0.0.0 dns0.eu
 0.0.0.0 dns4me.net
 0.0.0.0 dns8.org
@@ -186,6 +191,8 @@
 0.0.0.0 dnsforge.de
 0.0.0.0 dnsguard.pub
 0.0.0.0 dnspod.com
+0.0.0.0 dnswebvsn.com
+0.0.0.0 do-39574-tr.xyz
 0.0.0.0 doh.beauty
 0.0.0.0 doh.best
 0.0.0.0 doh.buzz
@@ -197,18 +204,24 @@
 0.0.0.0 domain.name
 0.0.0.0 dot.pub
 0.0.0.0 droyd.top
+0.0.0.0 dukun.de
 0.0.0.0 dyne.org
 0.0.0.0 easyhandshake.com
 0.0.0.0 eth.link
 0.0.0.0 getdnsapi.net
 0.0.0.0 greatideasforlife.lol
 0.0.0.0 gztech.me
+0.0.0.0 hfgx.shop
+0.0.0.0 himedns.com
 0.0.0.0 hitian.me
 0.0.0.0 hshh.org
 0.0.0.0 httpdns.pro
 0.0.0.0 ib.systems
 0.0.0.0 iij.jp
 0.0.0.0 inpssh.online
+0.0.0.0 intertop.link
+0.0.0.0 it-works4u.com
+0.0.0.0 it-works4u.nl
 0.0.0.0 ivnkn.xyz
 0.0.0.0 jabber-germany.de
 0.0.0.0 jackyes.ovh
@@ -216,35 +229,51 @@
 0.0.0.0 jimmyshjj.top
 0.0.0.0 jkdns.me
 0.0.0.0 kaiwu.xyz
+0.0.0.0 kavkaz.monster
 0.0.0.0 kilabit.info
+0.0.0.0 kx-97795-tr.xyz
 0.0.0.0 lastentarvike.fi
 0.0.0.0 ledns.eu
 0.0.0.0 lelux.fi
+0.0.0.0 lesuo.top
 0.0.0.0 lewsha.lol
+0.0.0.0 lifeisa.live
 0.0.0.0 loadlow.me
 0.0.0.0 lukscasino-542-tr.xyz
+0.0.0.0 mabuktogel.builders
 0.0.0.0 mabuktogel.business
+0.0.0.0 mabuktogel.cards
+0.0.0.0 mabuktogel.creditcard
+0.0.0.0 mabuktogel.limited
+0.0.0.0 mabuktogel.marketing
 0.0.0.0 mabuktogel.properties
+0.0.0.0 mabuktogel.solutions
 0.0.0.0 masters-of-cloud.de
 0.0.0.0 maxfong.cc
-0.0.0.0 mikezhang.xyz
+0.0.0.0 meganerd.nl
 0.0.0.0 moamao.shop
 0.0.0.0 morbitzer.de
 0.0.0.0 muxyuji.ru
+0.0.0.0 myatris.sbs
 0.0.0.0 najiakeji.top
 0.0.0.0 nicsezcheckfbi.gov
 0.0.0.0 ns3.com
 0.0.0.0 ntwrkh.pro
 0.0.0.0 nwps.fi
 0.0.0.0 o1.lt
+0.0.0.0 okado.online
 0.0.0.0 openbld.net
 0.0.0.0 paradise-human.shop
 0.0.0.0 pepetio.xyz
 0.0.0.0 pm7051-br.xyz
 0.0.0.0 polisitogel.contractors
 0.0.0.0 polisitogel.hair
+0.0.0.0 polisitogel.living
 0.0.0.0 polisitogel.webcam
 0.0.0.0 project-evoex.de
+0.0.0.0 puredns.org
+0.0.0.0 qqmcfw.tech
+0.0.0.0 quic.lol
 0.0.0.0 r1bnc.com
 0.0.0.0 regiopolis.cloud
 0.0.0.0 rethinkdns.com
@@ -265,7 +294,6 @@
 0.0.0.0 uncensoreddns.org
 0.0.0.0 urology.wiki
 0.0.0.0 v.recipes
-0.0.0.0 v0dka.ru
 0.0.0.0 vorlif.org
 0.0.0.0 vtcuong.site
 0.0.0.0 wikimedia-dns.org
@@ -276,6 +304,7 @@
 0.0.0.0 xholgm.top
 0.0.0.0 xn--durhre-yxa.de
 0.0.0.0 your-dns.run
+0.0.0.0 yovbak.com
 0.0.0.0 yuvelirtut.website
 0.0.0.0 zdn.ro
 0.0.0.0 zougloub.eu

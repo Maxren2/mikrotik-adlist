@@ -1,6 +1,6 @@
 ! Original: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/doh.txt
-! Version: 2026.1206.0824.33
-! Last modified: 2026-12-06T14:47:08.627Z
+! Version: 2026.1213.1514.09
+! Last modified: 2026-12-13T20:29:52.412Z
 ! Transformed by: https://github.com/Maxren2/mikrotik-adlist
 0.0.0.0 ss.0001.xyz
 0.0.0.0 ns.00dani.me
@@ -382,7 +382,6 @@
 0.0.0.0 doh.blitarian.com
 0.0.0.0 doh.blockerdns.com
 0.0.0.0 adh.blogcuahieu.com
-0.0.0.0 adguard.blogssl.com
 0.0.0.0 dns.blokada.org
 0.0.0.0 rfree1.blue-shield.at
 0.0.0.0 rfree2.blue-shield.at
@@ -516,7 +515,6 @@
 0.0.0.0 khimki.cloudns.be
 0.0.0.0 zeusvps.cloudns.nz
 0.0.0.0 dns-secondary.cloudnx.cloud
-0.0.0.0 dns.cloudseriousshit.com
 0.0.0.0 dns.cloudtrust.solutions
 0.0.0.0 ca.doh.cloudveil.org
 0.0.0.0 us.doh.cloudveil.org
@@ -587,7 +585,6 @@
 0.0.0.0 dns.damlayayinevi.com.tr
 0.0.0.0 adguard.doranpierst.com.tr
 0.0.0.0 dns.familiamichels.com.br
-0.0.0.0 adguard.gbrossi.com.br
 0.0.0.0 blackhole.gugainfo.com.br
 0.0.0.0 dns.hub.com.de
 0.0.0.0 adguardcloud.iasm.com.ar
@@ -605,6 +602,7 @@
 0.0.0.0 host94.rheingold.com.ua
 0.0.0.0 dns.rkjha.com.np
 0.0.0.0 cloud.securifi.com.my
+0.0.0.0 dns.sktr.com.tr
 0.0.0.0 dns.snaketech.com.br
 0.0.0.0 adg.spacework.com.mx
 0.0.0.0 doh.viatech.com.tw
@@ -645,7 +643,6 @@
 0.0.0.0 dns.csswg.org
 0.0.0.0 webdav.cubecloud.win
 0.0.0.0 qual.cuprum.ru
-0.0.0.0 dns.cwlys.com
 0.0.0.0 gc.cyberbeta.cn
 0.0.0.0 nanopi.cybergroove.net
 0.0.0.0 dns.cybertonic.tech
@@ -692,7 +689,6 @@
 0.0.0.0 archie-vps.ddns.net
 0.0.0.0 aveekay.ddns.net
 0.0.0.0 batshitcrazy.ddns.net
-0.0.0.0 cloudflares.ddns.net
 0.0.0.0 d-personal.ddns.net
 0.0.0.0 djtesok.ddns.net
 0.0.0.0 dnsresolver02.ddns.net
@@ -773,6 +769,7 @@
 0.0.0.0 mainframe.dewed.de
 0.0.0.0 dns.dewei.dev
 0.0.0.0 dns.dgea.fr
+0.0.0.0 dns.dget.top
 0.0.0.0 dns.dhemant.observer
 0.0.0.0 dns.isp.dhoho.net
 0.0.0.0 dns.diarbagus.id
@@ -950,7 +947,6 @@
 0.0.0.0 do.dnscrypt.uk
 0.0.0.0 doh.dnscrypt.uk
 0.0.0.0 v.dnscrypt.uk
-0.0.0.0 th1.dnsfinder.ir
 0.0.0.0 doh-lb-atl.dnsflex.com
 0.0.0.0 doh-lb-br.dnsflex.com
 0.0.0.0 doh-lb-ca-tor.dnsflex.com
@@ -960,7 +956,6 @@
 0.0.0.0 doh-lb-sg.dnsflex.com
 0.0.0.0 doh-lb-tr.dnsflex.com
 0.0.0.0 dns.dnshome.de
-0.0.0.0 dns.dnsoverhttps.net
 0.0.0.0 adguard2.dnsovertor.cc
 0.0.0.0 chuncheon.dnsovertor.cc
 0.0.0.0 japan.dnsovertor.cc
@@ -1032,6 +1027,7 @@
 0.0.0.0 derekcastle.duckdns.org
 0.0.0.0 dirrectumrx.duckdns.org
 0.0.0.0 djen250.duckdns.org
+0.0.0.0 dns9999.duckdns.org
 0.0.0.0 dorkanddoodle.duckdns.org
 0.0.0.0 e5v4.duckdns.org
 0.0.0.0 eccotestt.duckdns.org
@@ -1059,7 +1055,6 @@
 0.0.0.0 kakawka05.duckdns.org
 0.0.0.0 kalwat.duckdns.org
 0.0.0.0 kiwifunke.duckdns.org
-0.0.0.0 kolobok2.duckdns.org
 0.0.0.0 krafty31.duckdns.org
 0.0.0.0 krtekvpn.duckdns.org
 0.0.0.0 kubinet.duckdns.org
@@ -1137,7 +1132,6 @@
 0.0.0.0 az.dz4fun.top
 0.0.0.0 dns.dzkji.cn
 0.0.0.0 dnscache.e-utp.net
-0.0.0.0 doh.e7.work
 0.0.0.0 safe.eaccelera.com
 0.0.0.0 safe01.eaccelera.com
 0.0.0.0 adguard.easez.net
@@ -1148,6 +1142,7 @@
 0.0.0.0 doh.eddi.net
 0.0.0.0 dns.edgeburnmedia.com
 0.0.0.0 dns.edgeworkssystems.ca
+0.0.0.0 dns.edgy.network
 0.0.0.0 doh.edifiels.ru
 0.0.0.0 dns.edison42.dev
 0.0.0.0 agh.amber.edu.vn
@@ -1166,7 +1161,6 @@
 0.0.0.0 dns.elemental.software
 0.0.0.0 dns.eliv.kr
 0.0.0.0 adguard.elrobit.com
-0.0.0.0 nas.embraced.co
 0.0.0.0 gdns.end.pub
 0.0.0.0 hk.end.pub
 0.0.0.0 dns.engineer-lib.ru
@@ -1423,7 +1417,6 @@
 0.0.0.0 dns.gupthabrothers.in
 0.0.0.0 dns.gussguss.ovh
 0.0.0.0 dns.gutwe.in
-0.0.0.0 nas.guyifei.cn
 0.0.0.0 dns2.gw-host.ru
 0.0.0.0 hkns.gzelvis.com
 0.0.0.0 agh.gzhong.tw
@@ -1674,7 +1667,6 @@
 0.0.0.0 dns.jerryw.cn
 0.0.0.0 dns.jeserga.es
 0.0.0.0 dns1.jeserga.es
-0.0.0.0 adguard.jfchenier.ca
 0.0.0.0 dns.jhangy.us
 0.0.0.0 dns.jichi.io
 0.0.0.0 dns.jimirobaer.be
@@ -1761,7 +1753,6 @@
 0.0.0.0 shield.kidshielder.com
 0.0.0.0 doh.kidzonet.io
 0.0.0.0 dns.kikis-cloud-services.uk
-0.0.0.0 doh.killtw.im
 0.0.0.0 blog.kimiblock.top
 0.0.0.0 noad.kipp.cool
 0.0.0.0 d.kisnet.id
@@ -1842,9 +1833,7 @@
 0.0.0.0 dns.libost.xyz
 0.0.0.0 us.libost.xyz
 0.0.0.0 doh.libredns.gr
-0.0.0.0 doh.libredns.org
 0.0.0.0 dot.libredns.gr
-0.0.0.0 dns.lihj.me
 0.0.0.0 dns.lildinosaur.com
 0.0.0.0 dns.lilith.cloud
 0.0.0.0 dns.limitlessas.no
@@ -1994,7 +1983,6 @@
 0.0.0.0 dns.moraru.net
 0.0.0.0 doh.morpheion.space
 0.0.0.0 dns.motazhakim.com
-0.0.0.0 dns.mrkaran.dev
 0.0.0.0 dns.mstolik.org
 0.0.0.0 dns.msxnet.ru
 0.0.0.0 dns.mtoo.vip
@@ -2033,7 +2021,6 @@
 0.0.0.0 dns.vmath.my.id
 0.0.0.0 be2aja.my.id
 0.0.0.0 edns.my.id
-0.0.0.0 zapranet.my.id
 0.0.0.0 vds2380673.my-ihor.ru
 0.0.0.0 dns.my-softwares.me
 0.0.0.0 adghres.my1stps.ru
@@ -2055,7 +2042,6 @@
 0.0.0.0 cdn31.myfnet.com
 0.0.0.0 dns.myhomeassistant.ru
 0.0.0.0 dns.myhomezoo.com
-0.0.0.0 dns.mymachinepanda.online
 0.0.0.0 agh-ovh.mynetgear.com
 0.0.0.0 walker.mynetgear.com
 0.0.0.0 blackhole.myon.lu
@@ -2143,7 +2129,6 @@
 0.0.0.0 doh.sww.net.id
 0.0.0.0 homelab.terabit.net.id
 0.0.0.0 ns.net.kg
-0.0.0.0 tran.net.vn
 0.0.0.0 httpdns.n.netease.com
 0.0.0.0 httpdns-sdk.n.netease.com
 0.0.0.0 adguard.netmasc.services
@@ -2181,7 +2166,6 @@
 0.0.0.0 adguard.nielsenhost.dk
 0.0.0.0 dns.nieto.app
 0.0.0.0 dns.niffelen.com
-0.0.0.0 download.nightfoxi.ru
 0.0.0.0 sinkdns.nihatkalfazade.com
 0.0.0.0 adguard.niko-sem.com
 0.0.0.0 dnx.niko-sem.com
@@ -2219,7 +2203,6 @@
 0.0.0.0 us.novali.date
 0.0.0.0 dns.novg.net
 0.0.0.0 dns.npe.bz
-0.0.0.0 adguard.npglocal.com
 0.0.0.0 dns.npsolution.it
 0.0.0.0 xpen.ns01.info
 0.0.0.0 x.ns1net.com
@@ -2231,7 +2214,6 @@
 0.0.0.0 doh.nukys.ca
 0.0.0.0 irgrdns.nullapp.xyz
 0.0.0.0 dns.nullgate.net
-0.0.0.0 dns.nullrecon.com
 0.0.0.0 dns.numerus.com
 0.0.0.0 dns.nxsyspro.com
 0.0.0.0 qdns02.nymterm.com
@@ -2416,7 +2398,6 @@
 0.0.0.0 nl.dns.privex.io
 0.0.0.0 dns.valbatos.pro.vn
 0.0.0.0 home.promteh37.ru
-0.0.0.0 dns.propheci.xyz
 0.0.0.0 adg.proprietarypenguin.com
 0.0.0.0 dns.proprietarypenguin.com
 0.0.0.0 dns.prosto-helper.ru
@@ -2430,7 +2411,6 @@
 0.0.0.0 doh.pyry.me
 0.0.0.0 at.pzhg.me
 0.0.0.0 vpsus3.pzhg.me
-0.0.0.0 oracle.q66z.com
 0.0.0.0 home.qbak.net
 0.0.0.0 adk.qcloud.work
 0.0.0.0 v.qdev.cc
@@ -2528,15 +2508,12 @@
 0.0.0.0 dns2.rocksdns.ovh
 0.0.0.0 dns.roedel.cloud
 0.0.0.0 dns.rogpurs.com
-0.0.0.0 adg.rokh.biz
 0.0.0.0 adguard.rokian.net
 0.0.0.0 immich.rokian.net
-0.0.0.0 sync.rokian.net
 0.0.0.0 trilium.rokian.net
 0.0.0.0 vps.rokian.net
 0.0.0.0 vps-1a.rokian.net
 0.0.0.0 vps-1b.rokian.net
-0.0.0.0 dns.romain.tech
 0.0.0.0 dns.ronc.ru
 0.0.0.0 vps1.rootax.org
 0.0.0.0 vps2.rootax.org
@@ -2568,7 +2545,6 @@
 0.0.0.0 dns1.saferbfc.org
 0.0.0.0 dns2.saferbfc.org
 0.0.0.0 doh.safesurfer.io
-0.0.0.0 dns.safko.eu
 0.0.0.0 dns.sainternet.xyz
 0.0.0.0 shz.salamwarsi.com
 0.0.0.0 dns.sales-kbr.online
@@ -2607,8 +2583,6 @@
 0.0.0.0 dot.seby.io
 0.0.0.0 dns.sec511.com
 0.0.0.0 yavin.securahost.ca
-0.0.0.0 ads-doh.securedns.eu
-0.0.0.0 doh.securedns.eu
 0.0.0.0 dns.seekfor.top
 0.0.0.0 dns.seia.io
 0.0.0.0 dns.seiffert.me
@@ -2794,11 +2768,9 @@
 0.0.0.0 dns.tefuir0829.cn
 0.0.0.0 nidns.tehnopron.org
 0.0.0.0 family.dns.teknoholistik.com
-0.0.0.0 homenet.telecomitalia.it
 0.0.0.0 dns.telekom.de
 0.0.0.0 d51538618.access.telenet.be
 0.0.0.0 guard.telesterion.de
-0.0.0.0 agh.srv.tenete.net
 0.0.0.0 apne1.dns.terumi.club
 0.0.0.0 dns.soldier.terumi.club
 0.0.0.0 dns.tesem.dog
@@ -2863,7 +2835,6 @@
 0.0.0.0 apps.truckbel.com
 0.0.0.0 yuno.truckbel.com
 0.0.0.0 dns.truong.fi
-0.0.0.0 dns.trust404.win
 0.0.0.0 swe.try-dns.com
 0.0.0.0 dns.tryk.app
 0.0.0.0 dns.server2.tschoerner.eu
@@ -2898,7 +2869,6 @@
 0.0.0.0 resolver.unstoppable.io
 0.0.0.0 doh.unveildns.com
 0.0.0.0 dns.unx.io
-0.0.0.0 dns.uplenk.com
 0.0.0.0 dns.koala.us.to
 0.0.0.0 mcore.us.to
 0.0.0.0 outdoor.us.kg
@@ -2918,7 +2888,6 @@
 0.0.0.0 dns.vectorsigma.ru
 0.0.0.0 adguard.vegann.space
 0.0.0.0 dns.veikus.com
-0.0.0.0 dns.vemo.cc
 0.0.0.0 dns.venclous.org
 0.0.0.0 securedns.vendorvista.xyz
 0.0.0.0 adgx.vexnet.ro
@@ -2947,7 +2916,6 @@
 0.0.0.0 gw-ex.vrtmrz.net
 0.0.0.0 mdns.vseti.top
 0.0.0.0 pdns.vseti.top
-0.0.0.0 45.32.17.58.vultrusercontent.com
 0.0.0.0 solution.w10.life
 0.0.0.0 dns.w3ctag.org
 0.0.0.0 bh.wael.name
@@ -2970,6 +2938,8 @@
 0.0.0.0 dns.wdnts.eu
 0.0.0.0 dns.engineer.web.id
 0.0.0.0 dns.jsd.web.id
+0.0.0.0 dns.reytech.web.id
+0.0.0.0 dot.reytech.web.id
 0.0.0.0 doh.this.web.id
 0.0.0.0 dns6.web.id
 0.0.0.0 h4g3z1-doh.web.app
@@ -3101,6 +3071,7 @@
 0.0.0.0 adguard-kartoffel.zernico.de
 0.0.0.0 oraclejp01.zerotorez.com
 0.0.0.0 adguard.zesi.org
+0.0.0.0 dns.zfysora.com
 0.0.0.0 d.zhanchuraevv.ru
 0.0.0.0 httpdns.zhihu.com
 0.0.0.0 doh.zhongbr.uk
@@ -3187,7 +3158,6 @@
 0.0.0.0 applied-privacy.net
 0.0.0.0 arashi.solutions
 0.0.0.0 arcticstorm.ru
-0.0.0.0 aridia.ru
 0.0.0.0 askordom.ru
 0.0.0.0 atris.cyou
 0.0.0.0 atsilva.link
@@ -3240,7 +3210,6 @@
 0.0.0.0 crypto.sx
 0.0.0.0 cryptostorm.is
 0.0.0.0 cryptroute.com
-0.0.0.0 cubedns.com
 0.0.0.0 curser.dev
 0.0.0.0 cynntex.fun
 0.0.0.0 daverotaquio.net
@@ -3310,6 +3279,7 @@
 0.0.0.0 fanscloud.net
 0.0.0.0 faradns.net
 0.0.0.0 faradns2.net
+0.0.0.0 farewellkou.click
 0.0.0.0 fee4alpha.win
 0.0.0.0 fezgate.ovh
 0.0.0.0 fr37c1.ovh
@@ -3317,7 +3287,6 @@
 0.0.0.0 funti.cc
 0.0.0.0 funtikspb.ru
 0.0.0.0 futurearts.cc
-0.0.0.0 gammesfeld.eu
 0.0.0.0 genscorp.es
 0.0.0.0 getdnsapi.net
 0.0.0.0 gigatapbot.top
@@ -3386,6 +3355,7 @@
 0.0.0.0 kilabit.info
 0.0.0.0 kjmserwis.pl
 0.0.0.0 knight1.de
+0.0.0.0 ko-18948-tr.xyz
 0.0.0.0 kokesh.se
 0.0.0.0 kombaina.com
 0.0.0.0 komo4ek.ru
@@ -3438,7 +3408,6 @@
 0.0.0.0 mijoregner.de
 0.0.0.0 mikatos.de
 0.0.0.0 mikewaddick.com
-0.0.0.0 mikezhang.xyz
 0.0.0.0 minilla.store
 0.0.0.0 moamao.shop
 0.0.0.0 morbitzer.de
@@ -3479,7 +3448,6 @@
 0.0.0.0 pepetio.xyz
 0.0.0.0 pers-dns.com
 0.0.0.0 personal-proj-by-me.eu
-0.0.0.0 petinom.online
 0.0.0.0 phantom3c.net
 0.0.0.0 philqoo.com
 0.0.0.0 phongg.vn
@@ -3608,14 +3576,12 @@
 0.0.0.0 xbcpb668.com
 0.0.0.0 xbox-dns.ru
 0.0.0.0 xenergy.cc
-0.0.0.0 xfer.au
 0.0.0.0 xholgm.top
 0.0.0.0 xiaoxie.pro
 0.0.0.0 xiaoxinhui.cn
 0.0.0.0 xie.ke
 0.0.0.0 xins.live
 0.0.0.0 xlmhzs.com
-0.0.0.0 xn--80aecoigf4aatn.xn--p1ai
 0.0.0.0 xn--durhre-yxa.de
 0.0.0.0 yeralin.net
 0.0.0.0 your-dns.run

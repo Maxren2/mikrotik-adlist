@@ -1,6 +1,6 @@
 ! Original: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.tiktok.extended.txt
-! Version: 2026.1204.2222.55
-! Last modified: 2026-12-06T14:47:11.986Z
+! Version: 2026.1211.2218.20
+! Last modified: 2026-12-13T20:29:54.357Z
 ! Transformed by: https://github.com/Maxren2/mikrotik-adlist
 0.0.0.0 analytics.us.tiktok.com.bytedance.akadns.net
 0.0.0.0 p16-tiktok-ads-sg.tiktokcdn.com.bytegeo.akadns.net
@@ -30,12 +30,10 @@
 0.0.0.0 gpm-mon-va-useast1a.byteoversea.com
 0.0.0.0 gpm-mon-va-useast2a.byteoversea.com
 0.0.0.0 log.byteoversea.com
-0.0.0.0 log-tiktok.byteoversea.net
 0.0.0.0 log15.byteoversea.com
 0.0.0.0 log16.byteoversea.com
 0.0.0.0 maliva-mcs.byteoversea.com
 0.0.0.0 maliva-mcs-useast2a.byteoversea.com
-0.0.0.0 mcs-tiktok.byteoversea.net
 0.0.0.0 mon.byteoversea.com
 0.0.0.0 mon-csj-maliva-ios.byteoversea.com
 0.0.0.0 mon-va.byteoversea.com
@@ -108,7 +106,6 @@
 0.0.0.0 mediation-gab-normal-sg.capcutapi.com
 0.0.0.0 mon.capcutapi.us
 0.0.0.0 mon-boot.capcutapi.com
-0.0.0.0 mon-ee.capcutapi.com
 0.0.0.0 mon-sg.capcutapi.com
 0.0.0.0 mon-v2-boot.capcutapi.com
 0.0.0.0 mon-va.capcutapi.com
@@ -271,8 +268,6 @@
 0.0.0.0 analytics16-normal-useast5.tiktokw.us.edgesuite.net
 0.0.0.0 analytics16-normal-useast8.tiktokw.us.edgesuite.net
 0.0.0.0 mcs.tiktokw.us.edgesuite.net
-0.0.0.0 mon16-normal-useastred.tiktokv.eu.homeonair.net
-0.0.0.0 mcs16-normal-useastred.tiktokw.eu.homeonair.net
 0.0.0.0 p16-ad-va.ibyteimg.com
 0.0.0.0 p16-capcut-sg.ibyteimg.com
 0.0.0.0 p16-capcut-sign-sg.ibyteimg.com
@@ -281,8 +276,6 @@
 0.0.0.0 p19-ad-sg.ibyteimg.com
 0.0.0.0 p19-ttam-sg.ibyteimg.com
 0.0.0.0 p19-ttam-va.ibyteimg.com
-0.0.0.0 log3-normal-c-alisg.tiktokv.com.w.kunlunsl.com
-0.0.0.0 log3-normal-c-useast1a.tiktokv.com.w.kunlunsl.com
 0.0.0.0 tiktok-perf.mncdn.com
 0.0.0.0 rtlog16-normal-useastred.tiktokv.eu.intern.schreinereistumpf.de
 0.0.0.0 abtest-ch.snssdk.com
@@ -321,7 +314,7 @@
 0.0.0.0 vas-hl-x.snssdk.com
 0.0.0.0 vcl-brain.snssdk.com
 0.0.0.0 xlog.snssdk.com
-0.0.0.0 mon16-normal-alisg.tiktokv.com.www.sterenwifi.com
+0.0.0.0 log19-normal-alisg.tiktokv.com.www.sterenwifi.com
 0.0.0.0 rtlog17-normal-alisg.tiktokv.com.www.sterenwifi.com
 0.0.0.0 ads.in.tiktok.com
 0.0.0.0 ads.us.tiktok.com
@@ -359,6 +352,7 @@
 0.0.0.0 analytics16-normal-alisg.tiktok.com
 0.0.0.0 business-api.tiktok.com
 0.0.0.0 location.tiktok.com
+0.0.0.0 location-i18n.tiktok.com
 0.0.0.0 mcs-i18n.tiktok.com
 0.0.0.0 mcs-sg.tiktok.com
 0.0.0.0 mcs-va.tiktok.com
@@ -367,7 +361,6 @@
 0.0.0.0 mssdk-quic-sg.tiktok.com
 0.0.0.0 mssdk-sg.tiktok.com
 0.0.0.0 mssdk-va.tiktok.com
-0.0.0.0 mcs.tiktok-row.net
 0.0.0.0 p16-ad-va.tiktokcdn.com
 0.0.0.0 p16-tiktok-ads-sg.tiktokcdn.com
 0.0.0.0 p16-ttam-va.tiktokcdn.com
@@ -626,8 +619,6 @@
 0.0.0.0 log22-normal-zr.tiktokv.com
 0.0.0.0 log22-normal-zr-alisg.tiktokv.com
 0.0.0.0 log22-normal-zr-useast1a.tiktokv.com
-0.0.0.0 log3-normal-c-alisg.tiktokv.com
-0.0.0.0 log3-normal-c-useast1a.tiktokv.com
 0.0.0.0 log31-normal.tiktokv.com
 0.0.0.0 log31-normal-alisg.tiktokv.com
 0.0.0.0 log31-normal-no1a.tiktokv.eu
@@ -975,7 +966,6 @@
 0.0.0.0 log-va-us-looki.capcutapi.com.ttdns2.com
 0.0.0.0 mediation-gab-normal-sg.capcutapi.com.ttdns2.com
 0.0.0.0 mon-boot.capcutapi.com.ttdns2.com
-0.0.0.0 mon-ee.capcutapi.com.ttdns2.com
 0.0.0.0 mon-sg.capcutapi.com.ttdns2.com
 0.0.0.0 mon-v2-boot.capcutapi.com.ttdns2.com
 0.0.0.0 mon-va.capcutapi.com.ttdns2.com

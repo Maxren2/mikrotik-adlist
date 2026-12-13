@@ -1,27 +1,12 @@
 ! Original: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.oppo-realme.txt
-! Version: 2026.1203.2334.01
-! Last modified: 2026-12-06T14:47:11.184Z
+! Version: 2026.1207.1259.02
+! Last modified: 2026-12-13T20:29:53.906Z
 ! Transformed by: https://github.com/Maxren2/mikrotik-adlist
 0.0.0.0 opex-service-eu-allawna-e3dde.fr-w01.cngw.allawnos.com
 0.0.0.0 classify-app-eu.allawnos.com
 0.0.0.0 classify-app-in.allawnos.com
 0.0.0.0 classify-app-sg.allawnos.com
 0.0.0.0 classify-app-us.allawnos.com
-0.0.0.0 conn-service-eu-03.allawnos.com
-0.0.0.0 conn-service-eu-04.allawnos.com
-0.0.0.0 conn-service-eu-05.allawnos.com
-0.0.0.0 conn-service-eu-07.allawnos.com
-0.0.0.0 conn-service-eu-08.allawnos.com
-0.0.0.0 conn-service-in-03.allawnos.com
-0.0.0.0 conn-service-in-04.allawnos.com
-0.0.0.0 conn-service-in-05.allawnos.com
-0.0.0.0 conn-service-in-07.allawnos.com
-0.0.0.0 conn-service-in-08.allawnos.com
-0.0.0.0 conn-service-us-03.allawnos.com
-0.0.0.0 conn-service-us-04.allawnos.com
-0.0.0.0 conn-service-us-05.allawnos.com
-0.0.0.0 conn-service-us-07.allawnos.com
-0.0.0.0 conn-service-us-08.allawnos.com
 0.0.0.0 cota-service-sg.allawnos.com
 0.0.0.0 crypto-dsf-fr.allawnos.com
 0.0.0.0 crypto-dsf-in.allawnos.com
@@ -84,12 +69,6 @@
 0.0.0.0 zen-core-in.allawnos.com
 0.0.0.0 zen-core-sg.allawnos.com
 0.0.0.0 zen-core-us.allawnos.com
-0.0.0.0 conn-service-cn-03.allawntech.com
-0.0.0.0 conn-service-cn-04.allawntech.com
-0.0.0.0 conn-service-cn-05.allawntech.com
-0.0.0.0 conn-service-cn-07.allawntech.com
-0.0.0.0 conn-service-cn-08.allawntech.com
-0.0.0.0 conn-service-gl-01.allawntech.com
 0.0.0.0 smartcard.apps.coloros.com
 0.0.0.0 smartcardf.apps.coloros.com
 0.0.0.0 smartcardf-eu.apps.coloros.com

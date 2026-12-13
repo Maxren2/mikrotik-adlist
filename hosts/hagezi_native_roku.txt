@@ -1,13 +1,8 @@
 ! Original: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.roku.txt
-! Version: 2026.1127.2231.00
-! Last modified: 2026-11-29T14:39:44.241Z
+! Version: 2026.1211.2218.41
+! Last modified: 2026-12-13T20:29:54.160Z
 ! Transformed by: https://github.com/Maxren2/mikrotik-adlist
 0.0.0.0 roku.adsmeasurement.com
-0.0.0.0 adeng-identity-prod3.bdp.roku.com
-0.0.0.0 adeng-looker-bi-oneview-prod-1001.bdp.roku.com
-0.0.0.0 adeng-looker-dev-1001.bdp.roku.com
-0.0.0.0 adeng-looker-dev-1003.bdp.roku.com
-0.0.0.0 adi-airflow.bdp.roku.com
 0.0.0.0 ads.beta.roku.com
 0.0.0.0 samples.voice.cti.roku.com
 0.0.0.0 ads.z.data.roku.com
@@ -36,17 +31,15 @@
 0.0.0.0 blog-advertising-v2.us-east-1.msc.roku.com
 0.0.0.0 blog-advertising.msc.roku.com
 0.0.0.0 item-tracking.dev.sr.roku.com
-0.0.0.0 logs.dev.sr.roku.com
 0.0.0.0 traces.dev.sr.roku.com
 0.0.0.0 traces-us-east-1.dev.sr.roku.com
 0.0.0.0 traces-us-west-2.dev.sr.roku.com
 0.0.0.0 userdata.dev.sr.roku.com
 0.0.0.0 assets.sr.roku.com
-0.0.0.0 logs.sr.roku.com
 0.0.0.0 traces.sr.roku.com
 0.0.0.0 userdata.sr.roku.com
-0.0.0.0 giga.logs.staging.roku.com
 0.0.0.0 ads.staging.roku.com
+0.0.0.0 logs.staging.roku.com
 0.0.0.0 wwwimg.staging.roku.com
 0.0.0.0 pixel.staging.web.roku.com
 0.0.0.0 customer-feedbacks.web.roku.com

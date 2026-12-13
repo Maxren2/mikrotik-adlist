@@ -1,6 +1,6 @@
 ! Original: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.apple.txt
-! Version: 2026.1127.2226.44
-! Last modified: 2026-11-29T14:39:43.472Z
+! Version: 2026.1210.0631.54
+! Last modified: 2026-12-13T20:29:53.616Z
 ! Transformed by: https://github.com/Maxren2/mikrotik-adlist
 0.0.0.0 cstat.g.aaplimg.com
 0.0.0.0 diagassets.g.aaplimg.com
@@ -99,5 +99,4 @@
 0.0.0.0 marketing.services.apple
 0.0.0.0 beacon.shazam.com
 0.0.0.0 h4g3z1-native-apple.web.app
-0.0.0.0 applemediaservices.com
 0.0.0.0 qwapi.com

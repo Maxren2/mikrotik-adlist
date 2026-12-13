@@ -1,6 +1,6 @@
 ! Original: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.amazon.txt
-! Version: 2026.1127.2227.17
-! Last modified: 2026-11-29T14:39:43.294Z
+! Version: 2026.1211.2217.40
+! Last modified: 2026-12-13T20:29:53.508Z
 ! Transformed by: https://github.com/Maxren2/mikrotik-adlist
 0.0.0.0 3px.axp.amazon-adsystem.com
 0.0.0.0 aan.amazon.co.jp
@@ -284,23 +284,17 @@
 0.0.0.0 sponsored-ads-euc-1.amazon-adsystem.com
 0.0.0.0 sponsored-ads-fe.amazon-adsystem.com
 0.0.0.0 sponsored-ads-na.amazon-adsystem.com
-0.0.0.0 sponsored-ads.amazon.ae
 0.0.0.0 sponsored-ads.amazon.ca
 0.0.0.0 sponsored-ads.amazon.co.jp
 0.0.0.0 sponsored-ads.amazon.co.uk
-0.0.0.0 sponsored-ads.amazon.co.za
 0.0.0.0 sponsored-ads.amazon.com.au
 0.0.0.0 sponsored-ads.amazon.com.br
 0.0.0.0 sponsored-ads.amazon.com.mx
-0.0.0.0 sponsored-ads.amazon.com.tr
 0.0.0.0 sponsored-ads.amazon.com
-0.0.0.0 sponsored-ads.amazon.de
-0.0.0.0 sponsored-ads.amazon.eg
 0.0.0.0 sponsored-ads.amazon.es
 0.0.0.0 sponsored-ads.amazon.fr
 0.0.0.0 sponsored-ads.amazon.in
 0.0.0.0 sponsored-ads.amazon.it
-0.0.0.0 sponsored-ads.amazon.sa
 0.0.0.0 sponsored-ads.amazon.sg
 0.0.0.0 sq-tungsten-ts-eu.amazon-adsystem.com
 0.0.0.0 sq-tungsten-ts-fe.amazon-adsystem.com
