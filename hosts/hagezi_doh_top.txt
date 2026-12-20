@@ -1,6 +1,6 @@
 ! Original: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/doh.top.txt
-! Version: 2026.1213.0755.48
-! Last modified: 2026-12-13T20:29:52.546Z
+! Version: 2026.1220.0759.37
+! Last modified: 2026-12-20T11:17:42.542Z
 ! Transformed by: https://github.com/Maxren2/mikrotik-adlist
 0.0.0.0 httpdns.music.163.com
 0.0.0.0 doh.360.cn
@@ -54,7 +54,6 @@
 0.0.0.0 waterfox-ohttp-relay.fastly-edge.com
 0.0.0.0 ns1.fdn.fr
 0.0.0.0 doh.ffmuc.net
-0.0.0.0 doh.flashstart.com
 0.0.0.0 dns.gamban.com
 0.0.0.0 moph.go.th
 0.0.0.0 dns.google.com
@@ -83,7 +82,6 @@
 0.0.0.0 dns.aa.net.uk
 0.0.0.0 ns.net.kg
 0.0.0.0 httpdns.n.netease.com
-0.0.0.0 httpdns-sdk.n.netease.com
 0.0.0.0 dns.nextdns.io
 0.0.0.0 steering.nextdns.io
 0.0.0.0 odvr.nic.cz
@@ -186,7 +184,6 @@
 0.0.0.0 dns4me.net
 0.0.0.0 dns8.org
 0.0.0.0 dnsdoh.art
-0.0.0.0 dnsenc.com
 0.0.0.0 dnsforfamily.com
 0.0.0.0 dnsforge.de
 0.0.0.0 dnsguard.pub
@@ -248,9 +245,9 @@
 0.0.0.0 mabuktogel.marketing
 0.0.0.0 mabuktogel.properties
 0.0.0.0 mabuktogel.solutions
+0.0.0.0 malanser.ru
 0.0.0.0 masters-of-cloud.de
 0.0.0.0 maxfong.cc
-0.0.0.0 meganerd.nl
 0.0.0.0 moamao.shop
 0.0.0.0 morbitzer.de
 0.0.0.0 muxyuji.ru

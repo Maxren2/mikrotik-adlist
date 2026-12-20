@@ -1,6 +1,6 @@
 ! Original: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.winoffice.txt
-! Version: 2026.1211.2217.48
-! Last modified: 2026-12-13T20:29:54.586Z
+! Version: 2026.1218.2217.38
+! Last modified: 2026-12-20T11:17:45.397Z
 ! Transformed by: https://github.com/Maxren2/mikrotik-adlist
 0.0.0.0 c-bingapis-com.dual-a-0034.a-msedge.net
 0.0.0.0 measure.office.com.akamaized.net
@@ -40,7 +40,8 @@
 0.0.0.0 raka.bing.com
 0.0.0.0 c.bingapis.com
 0.0.0.0 measure.office.net.edgesuite.net
-0.0.0.0 75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net
+0.0.0.0 js.monitor.azure.com.homeonair.net
+0.0.0.0 measure.office.com.homeonair.net
 0.0.0.0 measure.office.net.homeonair.net
 0.0.0.0 auc-visio-telemetry.officeapps.live.com
 0.0.0.0 brc-visio-telemetry.officeapps.live.com
@@ -135,6 +136,7 @@
 0.0.0.0 rad.live.com
 0.0.0.0 ssw.live.com
 0.0.0.0 watson.live.com
+0.0.0.0 measure.office.net.wifi.microdoc.com
 0.0.0.0 logs.appsource.microsoft.com
 0.0.0.0 pipe.aria.microsoft.com
 0.0.0.0 collector.azure.microsoft.cloud
@@ -218,7 +220,6 @@
 0.0.0.0 s-ring-fallback.msedge.net
 0.0.0.0 t-ring.msedge.net
 0.0.0.0 t-ring-fallback.msedge.net
-0.0.0.0 t-ring-fallback-s2.msedge.net
 0.0.0.0 t-ring-fallbacks1.msedge.net
 0.0.0.0 t-ring-s2.msedge.net
 0.0.0.0 t-ring-trafficshield.msedge.net

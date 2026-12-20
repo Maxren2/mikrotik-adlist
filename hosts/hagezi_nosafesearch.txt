@@ -1,6 +1,6 @@
 ! Original: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/nosafesearch.txt
-! Version: 2026.1211.2209.43
-! Last modified: 2026-12-13T20:29:53.276Z
+! Version: 2026.1218.2208.54
+! Last modified: 2026-12-20T11:17:43.465Z
 ! Transformed by: https://github.com/Maxren2/mikrotik-adlist
 0.0.0.0 search.0xgingi.com
 0.0.0.0 search.2b9t.xyz
@@ -82,7 +82,6 @@
 0.0.0.0 blackle.com
 0.0.0.0 gigablast.io
 0.0.0.0 gogoprivate.com
-0.0.0.0 librex.me
 0.0.0.0 lycos.com
 0.0.0.0 metasearx.com
 0.0.0.0 millionshort.com

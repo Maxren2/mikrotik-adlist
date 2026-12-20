@@ -1,6 +1,6 @@
 ! Original: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/blocklist-referral-native.txt
-! Version: 2026.1213.0718.48
-! Last modified: 2026-12-13T20:29:53.395Z
+! Version: 2026.1220.0721.41
+! Last modified: 2026-12-20T11:17:43.621Z
 ! Transformed by: https://github.com/Maxren2/mikrotik-adlist
 0.0.0.0 l.1mp.ru
 0.0.0.0 links.2ns.fi
@@ -99,7 +99,6 @@
 0.0.0.0 aax-events-cell01-cf.us-west.3px.axp.amazon-adsystem.com
 0.0.0.0 aax-events-cell02-cf.us-west.3px.axp.amazon-adsystem.com
 0.0.0.0 aax-events-pdns-wt.us-west.3px.axp.amazon-adsystem.com
-0.0.0.0 aax-events-cell01-cf.ap-southeast.aps.axp.amazon-adsystem.com
 0.0.0.0 aax-events-cell02-cf.ap-southeast.aps.axp.amazon-adsystem.com
 0.0.0.0 aax-events-cell02-wt.ap-southeast.aps.axp.amazon-adsystem.com
 0.0.0.0 aax-events-cell01.eu-west.aps.axp.amazon-adsystem.com
@@ -255,7 +254,6 @@
 0.0.0.0 links.email.crunchbase.com
 0.0.0.0 bcp.crwdcntrl.net
 0.0.0.0 m-3b5ue.custobar.com
-0.0.0.0 m-5gene.custobar.com
 0.0.0.0 m-6pyms.custobar.com
 0.0.0.0 m-7uz3v.custobar.com
 0.0.0.0 m-ax.custobar.com
@@ -265,7 +263,6 @@
 0.0.0.0 m-fi32s.custobar.com
 0.0.0.0 m-gs5w6.custobar.com
 0.0.0.0 m-gzmk5.custobar.com
-0.0.0.0 m-hbr.custobar.com
 0.0.0.0 m-hju7x.custobar.com
 0.0.0.0 m-jzt.custobar.com
 0.0.0.0 m-kpz.custobar.com
@@ -281,7 +278,6 @@
 0.0.0.0 m-szy.custobar.com
 0.0.0.0 m-tfe.custobar.com
 0.0.0.0 m-tmsif.custobar.com
-0.0.0.0 m-tp3tv.custobar.com
 0.0.0.0 m-vq63s.custobar.com
 0.0.0.0 m-zwhsc.custobar.com
 0.0.0.0 edge-e-balw.customer.io
@@ -320,6 +316,7 @@
 0.0.0.0 click.dji.com
 0.0.0.0 postsign.docusign.com
 0.0.0.0 klclick.dollarshaveclub.com
+0.0.0.0 c2827.dotomi.com
 0.0.0.0 cadent-match.dotomi.com
 0.0.0.0 casale-match.dotomi.com
 0.0.0.0 cj.dotomi.com
@@ -334,12 +331,12 @@
 0.0.0.0 tagm.eduscho.at
 0.0.0.0 track.effiliation.com
 0.0.0.0 track34102166105.effiliation.com
-0.0.0.0 track34102167160.effiliation.com
 0.0.0.0 track35190150.effiliation.com
 0.0.0.0 api.elasticemail.com
 0.0.0.0 hs.eloqua.com
 0.0.0.0 profitshare.emag.ro
 0.0.0.0 list-unsubscribe.eservice.emarsys.net
+0.0.0.0 suite1.emarsys.net
 0.0.0.0 suite1-cf.emarsys.net
 0.0.0.0 suite10.emarsys.net
 0.0.0.0 suite11.emarsys.net
@@ -388,7 +385,6 @@
 0.0.0.0 suite58-cf.emarsys.net
 0.0.0.0 suite59.emarsys.net
 0.0.0.0 suite6.emarsys.net
-0.0.0.0 suite6-cf.emarsys.net
 0.0.0.0 suite60.emarsys.net
 0.0.0.0 suite63.emarsys.net
 0.0.0.0 suite67-cf.emarsys.net
@@ -399,7 +395,6 @@
 0.0.0.0 eat.emmasolutions.net
 0.0.0.0 t.en25.com
 0.0.0.0 track01.engagelab.email
-0.0.0.0 track02.engagelab.email
 0.0.0.0 click.esky.com
 0.0.0.0 trk.esn.com
 0.0.0.0 ablink.email.etsy.com
@@ -442,6 +437,7 @@
 0.0.0.0 cl.s6.exct.net
 0.0.0.0 cl.s7.exct.net
 0.0.0.0 cl.exct.net
+0.0.0.0 click.idprotect.experian.com
 0.0.0.0 click.e.usa.experian.com
 0.0.0.0 cdn.e-pfg.exponea.com
 0.0.0.0 cdn.eu1.exponea.com
@@ -449,16 +445,16 @@
 0.0.0.0 cdn.network.exponea.com
 0.0.0.0 cdn.uk.exponea.com
 0.0.0.0 cdn.us1.exponea.com
+0.0.0.0 alx-cdn.exponea.com
 0.0.0.0 cdn.exponea.com
 0.0.0.0 dgl-cdn.exponea.com
-0.0.0.0 dvr-cdn.exponea.com
 0.0.0.0 els-cdn.exponea.com
-0.0.0.0 fis-iittala-cdn.exponea.com
 0.0.0.0 hpt-cdn.exponea.com
 0.0.0.0 khb-cdn.exponea.com
 0.0.0.0 pan-cdn.exponea.com
 0.0.0.0 puc-cdn.exponea.com
 0.0.0.0 ri-cdn.exponea.com
+0.0.0.0 rozetka-cdn.exponea.com
 0.0.0.0 sazka-cdn.exponea.com
 0.0.0.0 thu-cdn.exponea.com
 0.0.0.0 tpl-cdn.exponea.com
@@ -508,7 +504,7 @@
 0.0.0.0 adservice.google.nl
 0.0.0.0 adservice.google.no
 0.0.0.0 adservice.google.pl
-0.0.0.0 adservice.google.rs
+0.0.0.0 adservice.google.ro
 0.0.0.0 adservice.google.ru
 0.0.0.0 adservice.google.se
 0.0.0.0 adservice.google.sk
@@ -541,7 +537,6 @@
 0.0.0.0 c.hubz.pl
 0.0.0.0 ssl.hurra.com
 0.0.0.0 imp.i104546.net
-0.0.0.0 imp.i116503.net
 0.0.0.0 imp.i154272.net
 0.0.0.0 imp.i254217.net
 0.0.0.0 imp.i305175.net
@@ -595,6 +590,7 @@
 0.0.0.0 ad.lifesight.io
 0.0.0.0 tr.line.me
 0.0.0.0 r.linksprf.com
+0.0.0.0 trck.linkster.co
 0.0.0.0 click.linksynergy.com
 0.0.0.0 go.linkwi.se
 0.0.0.0 adsv.svc.litv.tv
@@ -622,8 +618,6 @@
 0.0.0.0 track.mfilter.net
 0.0.0.0 go.microsoft.com
 0.0.0.0 target.microsoft.com
-0.0.0.0 click.email.microsoftemail.com
-0.0.0.0 image.email.microsoftemail.com
 0.0.0.0 email.microsoftonline.com
 0.0.0.0 tracking.minetracking.com
 0.0.0.0 click.mlsend.com
@@ -633,7 +627,6 @@
 0.0.0.0 api-02.moengage.com
 0.0.0.0 api-03.moengage.com
 0.0.0.0 api-04.moengage.com
-0.0.0.0 bapi-01.moengage.com
 0.0.0.0 bapi-02.moengage.com
 0.0.0.0 bapi-04.moengage.com
 0.0.0.0 t.emailing.monoprix.fr
@@ -675,13 +668,12 @@
 0.0.0.0 track.omguk.com
 0.0.0.0 mail.onedrive.com
 0.0.0.0 app1a.gateway.portal.outreach.io
+0.0.0.0 app1c.gateway.portal.outreach.io
 0.0.0.0 app1e.gateway.portal.outreach.io
 0.0.0.0 app2a.gateway.portal.outreach.io
 0.0.0.0 app2c.gateway.portal.outreach.io
-0.0.0.0 app1a.outreach.io
 0.0.0.0 app1c.outreach.io
 0.0.0.0 app1e.outreach.io
-0.0.0.0 app1f.outreach.io
 0.0.0.0 app2a.outreach.io
 0.0.0.0 ct.paidmediatrk.com
 0.0.0.0 sites.paradox.ai
@@ -987,7 +979,6 @@
 0.0.0.0 botman.ninja
 0.0.0.0 breaknewz.com
 0.0.0.0 buff.ly
-0.0.0.0 bulletinweb.com
 0.0.0.0 cc-dt.com
 0.0.0.0 cj.com
 0.0.0.0 cjads.com
@@ -1121,7 +1112,6 @@
 0.0.0.0 mention-me.com
 0.0.0.0 micpn.com
 0.0.0.0 mjt.lu
-0.0.0.0 mkto-ab010150.com
 0.0.0.0 mkto-ab010164.com
 0.0.0.0 mkto-ab020242.com
 0.0.0.0 mkto-ab040081.com
@@ -1140,6 +1130,7 @@
 0.0.0.0 mkto-ab250167.com
 0.0.0.0 mkto-ab300154.com
 0.0.0.0 mkto-ab390033.com
+0.0.0.0 mkto-ab390037.com
 0.0.0.0 mkto-ab410098.com
 0.0.0.0 mkto-ab420198.com
 0.0.0.0 mkto-ab430186.com
@@ -1148,13 +1139,14 @@
 0.0.0.0 mkto-ab440036.com
 0.0.0.0 mkto-ab450015.com
 0.0.0.0 mkto-ab460165.com
+0.0.0.0 mkto-ab550184.com
 0.0.0.0 mkto-ab560068.com
 0.0.0.0 mkto-ab570052.com
 0.0.0.0 mkto-ab570128.com
 0.0.0.0 mkto-ab580004.com
 0.0.0.0 mkto-ab630042.com
 0.0.0.0 mkto-ab680085.com
-0.0.0.0 mkto-abj0022.com
+0.0.0.0 mkto-ab690132.com
 0.0.0.0 mkto-cs0007.com
 0.0.0.0 mkto-d0071.com
 0.0.0.0 mkto-h0163.com
@@ -1164,6 +1156,8 @@
 0.0.0.0 mkto-lon030291.com
 0.0.0.0 mkto-lon040102.com
 0.0.0.0 mkto-lon050143.com
+0.0.0.0 mkto-lon060131.com
+0.0.0.0 mkto-lon060213.com
 0.0.0.0 mkto-lon070075.com
 0.0.0.0 mkto-lon080059.com
 0.0.0.0 mkto-lon090040.com
@@ -1172,13 +1166,14 @@
 0.0.0.0 mkto-mlm10030005.com
 0.0.0.0 mkto-mlm10040018.com
 0.0.0.0 mkto-nld1010057.com
-0.0.0.0 mkto-nld1020025.com
 0.0.0.0 mkto-nld1020084.com
 0.0.0.0 mkto-nld1020138.com
 0.0.0.0 mkto-nld1020182.com
 0.0.0.0 mkto-nld1020221.com
 0.0.0.0 mkto-nld1030007.com
 0.0.0.0 mkto-nld1050103.com
+0.0.0.0 mkto-nld1050130.com
+0.0.0.0 mkto-nld1050162.com
 0.0.0.0 mkto-sj010104.com
 0.0.0.0 mkto-sj010128.com
 0.0.0.0 mkto-sj010203.com
@@ -1201,13 +1196,13 @@
 0.0.0.0 mkto-sj310061.com
 0.0.0.0 mkto-sj320080.com
 0.0.0.0 mkto-sj330006.com
-0.0.0.0 mkto-sj360142.com
 0.0.0.0 mkto-sj380103.com
 0.0.0.0 mkto-sjg0030.com
 0.0.0.0 mkto-sjh0178.com
 0.0.0.0 mkto-sji0183.com
 0.0.0.0 mkto-sjo0288.com
 0.0.0.0 mkto-sn020063.com
+0.0.0.0 mkto-sn040166.com
 0.0.0.0 mkto-test.com
 0.0.0.0 mktoweb.com
 0.0.0.0 mmtro.com
@@ -1308,6 +1303,7 @@
 0.0.0.0 trackwithadsplus.com
 0.0.0.0 tradedoubler.com
 0.0.0.0 tradetracker.com
+0.0.0.0 trkjkamaret.com
 0.0.0.0 trkn.us
 0.0.0.0 trkrcc.com
 0.0.0.0 uinterbox.com

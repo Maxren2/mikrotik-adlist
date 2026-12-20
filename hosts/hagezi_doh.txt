@@ -1,6 +1,6 @@
 ! Original: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/doh.txt
-! Version: 2026.1213.1514.09
-! Last modified: 2026-12-13T20:29:52.412Z
+! Version: 2026.1219.1914.58
+! Last modified: 2026-12-20T11:17:42.358Z
 ! Transformed by: https://github.com/Maxren2/mikrotik-adlist
 0.0.0.0 ss.0001.xyz
 0.0.0.0 ns.00dani.me
@@ -550,7 +550,6 @@
 0.0.0.0 dns.rawalker.co.nz
 0.0.0.0 dns.safesurfer.co.nz
 0.0.0.0 dns.skuy.co.id
-0.0.0.0 dns.spil.co.id
 0.0.0.0 dns.srinivasrao.co.in
 0.0.0.0 dns1.thylacine.co.nz
 0.0.0.0 dns2.thylacine.co.nz
@@ -788,7 +787,6 @@
 0.0.0.0 fdns2.dismail.de
 0.0.0.0 adguard.diylab.in
 0.0.0.0 f4ckdns.dl4mt.dev
-0.0.0.0 dns.dlinders.nl
 0.0.0.0 home.dlinkddns.com
 0.0.0.0 fargos2.dns.army
 0.0.0.0 homec92.dns.army
@@ -1086,7 +1084,6 @@
 0.0.0.0 rcpc2.duckdns.org
 0.0.0.0 rexdns.duckdns.org
 0.0.0.0 rsanchez88.duckdns.org
-0.0.0.0 russia5992.duckdns.org
 0.0.0.0 sabeendns.duckdns.org
 0.0.0.0 salvadoserver.duckdns.org
 0.0.0.0 site-2.duckdns.org
@@ -1142,7 +1139,6 @@
 0.0.0.0 doh.eddi.net
 0.0.0.0 dns.edgeburnmedia.com
 0.0.0.0 dns.edgeworkssystems.ca
-0.0.0.0 dns.edgy.network
 0.0.0.0 doh.edifiels.ru
 0.0.0.0 dns.edison42.dev
 0.0.0.0 agh.amber.edu.vn
@@ -1949,6 +1945,7 @@
 0.0.0.0 rwkdwpwsyv48.mikopono.nl
 0.0.0.0 dns.millernetwork.uk
 0.0.0.0 color.mine.bz
+0.0.0.0 nl-nod2.mineweb.cc
 0.0.0.0 aitkcrev.minhduc.pw
 0.0.0.0 guard.miracloud.fr
 0.0.0.0 prg.miskos.eu
@@ -2065,48 +2062,17 @@
 0.0.0.0 dns.narl.app
 0.0.0.0 dns.nas-server.ru
 0.0.0.0 adguard.nasaud.info
-0.0.0.0 ae-fuj-w-p-1.nashkan.net
-0.0.0.0 ae-fuj-w-p-2.nashkan.net
-0.0.0.0 ae-fuj-w-p-3.nashkan.net
 0.0.0.0 au-syd-w-f-1.nashkan.net
-0.0.0.0 au-syd-w-p-1.nashkan.net
-0.0.0.0 de-fra-w-f-1.nashkan.net
-0.0.0.0 de-fra-w-f-2.nashkan.net
-0.0.0.0 de-fra-w-f-3.nashkan.net
-0.0.0.0 de-fra-w-p-1.nashkan.net
 0.0.0.0 de-fsn-w-p-1.nashkan.net
 0.0.0.0 fi-hel-w-f-2.nashkan.net
 0.0.0.0 fi-hel-w-p-1.nashkan.net
-0.0.0.0 gb-cov-w-f-1.nashkan.net
-0.0.0.0 gb-cov-w-f-2.nashkan.net
-0.0.0.0 gb-cov-w-p-1.nashkan.net
-0.0.0.0 gb-lon-w-f-1.nashkan.net
-0.0.0.0 gb-lon-w-p-1.nashkan.net
-0.0.0.0 gb-lon-w-p-2.nashkan.net
-0.0.0.0 jp-tyo-w-p-1.nashkan.net
 0.0.0.0 kz-pav-w-p-1.nashkan.net
-0.0.0.0 nl-ams-w-p-1.nashkan.net
-0.0.0.0 nl-dro-w-f-1.nashkan.net
-0.0.0.0 nl-dro-w-p-1.nashkan.net
 0.0.0.0 pl-waw-w-p-2.nashkan.net
-0.0.0.0 ro-buc-w-f-1.nashkan.net
-0.0.0.0 ro-buc-w-p-1.nashkan.net
-0.0.0.0 sg-w-f-1.nashkan.net
-0.0.0.0 sg-w-p-1.nashkan.net
 0.0.0.0 tr-ist-w-p-2.nashkan.net
 0.0.0.0 us-ash-w-f-1.nashkan.net
-0.0.0.0 us-chi-w-f-1.nashkan.net
-0.0.0.0 us-chi-w-p-1.nashkan.net
 0.0.0.0 us-dal-w-p-1.nashkan.net
 0.0.0.0 us-hil-w-f-1.nashkan.net
 0.0.0.0 us-hil-w-p-1.nashkan.net
-0.0.0.0 us-jac-w-f-1.nashkan.net
-0.0.0.0 us-jac-w-p-1.nashkan.net
-0.0.0.0 us-kan-w-f-1.nashkan.net
-0.0.0.0 us-kan-w-p-1.nashkan.net
-0.0.0.0 us-lax-w-f-1.nashkan.net
-0.0.0.0 us-nyc-w-f-1.nashkan.net
-0.0.0.0 us-nyc-w-p-1.nashkan.net
 0.0.0.0 us-saj-w-f-1.nashkan.net
 0.0.0.0 us-saj-w-p-1.nashkan.net
 0.0.0.0 dns.naskell.ru
@@ -2383,9 +2349,12 @@
 0.0.0.0 office.pramanik.org
 0.0.0.0 dns2.prima-solusindo.com
 0.0.0.0 agh.printk.info
+0.0.0.0 hungary.privacy-dns.pw
+0.0.0.0 india.privacy-dns.pw
 0.0.0.0 las-vegas.privacy-dns.pw
 0.0.0.0 luxembourg.privacy-dns.pw
 0.0.0.0 romania.privacy-dns.pw
+0.0.0.0 sweden.privacy-dns.pw
 0.0.0.0 switzerland.privacy-dns.pw
 0.0.0.0 united-arab-emirates.privacy-dns.pw
 0.0.0.0 dns.privado.ovh
@@ -2652,7 +2621,6 @@
 0.0.0.0 myprivityddns.softether.net
 0.0.0.0 myprivityvpn.softether.net
 0.0.0.0 dns.sogemoge.art
-0.0.0.0 ns.solutics.ec
 0.0.0.0 ns.solutionsbest.de
 0.0.0.0 388024.vm.spacecore.network
 0.0.0.0 adguard.spaceindex.net
@@ -2665,7 +2633,6 @@
 0.0.0.0 hades001.spv.gg
 0.0.0.0 s1.srch.top
 0.0.0.0 adguard.sre.ovh
-0.0.0.0 dns2.srv-home.fr
 0.0.0.0 resolve.srv-pro.de
 0.0.0.0 resolve02.srv-pro.de
 0.0.0.0 resolve2.srv-pro.de
@@ -2802,7 +2769,6 @@
 0.0.0.0 ad.timefine.org
 0.0.0.0 adb.timnichollsphotography.com
 0.0.0.0 dns1.timothy-dev.com
-0.0.0.0 adguard.timoz.fr
 0.0.0.0 dns.tipsy.coffee
 0.0.0.0 adguard.titov.es
 0.0.0.0 dns.titov.cz
@@ -2939,7 +2905,6 @@
 0.0.0.0 dns.engineer.web.id
 0.0.0.0 dns.jsd.web.id
 0.0.0.0 dns.reytech.web.id
-0.0.0.0 dot.reytech.web.id
 0.0.0.0 doh.this.web.id
 0.0.0.0 dns6.web.id
 0.0.0.0 h4g3z1-doh.web.app
@@ -2999,6 +2964,8 @@
 0.0.0.0 dns.xcapenet.ru
 0.0.0.0 doh.xcom.pro
 0.0.0.0 dns.xdefense.in
+0.0.0.0 dns.xdp.es
+0.0.0.0 lite.xdp.es
 0.0.0.0 vsrv15195.customer.xenway.de
 0.0.0.0 doh2.gslb2.xfinity.com
 0.0.0.0 doh.xfinity.com
@@ -3232,7 +3199,6 @@
 0.0.0.0 dns4me.net
 0.0.0.0 dns8.org
 0.0.0.0 dnsdoh.art
-0.0.0.0 dnsenc.com
 0.0.0.0 dnsforfamily.com
 0.0.0.0 dnsforge.de
 0.0.0.0 dnsguard.pub
@@ -3343,7 +3309,6 @@
 0.0.0.0 joshberg.org
 0.0.0.0 juicysalmon.ru
 0.0.0.0 k3n.pw
-0.0.0.0 kaandikec.com
 0.0.0.0 kaiwu.xyz
 0.0.0.0 kallemarc.de
 0.0.0.0 kavkaz.monster
@@ -3402,7 +3367,6 @@
 0.0.0.0 mccants.link
 0.0.0.0 mcttechs.com
 0.0.0.0 mediavault.ee
-0.0.0.0 meganerd.nl
 0.0.0.0 meowless.club
 0.0.0.0 mfimail.eu
 0.0.0.0 mijoregner.de

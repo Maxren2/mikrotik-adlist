@@ -1,6 +1,6 @@
 ! Original: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.tiktok.txt
-! Version: 2026.1211.2218.08
-! Last modified: 2026-12-13T20:29:54.236Z
+! Version: 2026.1218.2218.00
+! Last modified: 2026-12-20T11:17:44.857Z
 ! Transformed by: https://github.com/Maxren2/mikrotik-adlist
 0.0.0.0 analytics.us.tiktok.com.bytedance.akadns.net
 0.0.0.0 analytics.us.tiktok.com.bytewlb.akadns.net
@@ -207,7 +207,6 @@
 0.0.0.0 analytics16-normal-alisg.tiktok.com
 0.0.0.0 business-api.tiktok.com
 0.0.0.0 location.tiktok.com
-0.0.0.0 location-i18n.tiktok.com
 0.0.0.0 mcs-i18n.tiktok.com
 0.0.0.0 mcs-va.tiktok.com
 0.0.0.0 p19-tiktok-ads-sg.tiktokcdn.com
